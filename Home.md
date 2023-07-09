@@ -1,1 +1,1 @@
-Welcome to the bom-project wiki!
+Guess this is public :(
