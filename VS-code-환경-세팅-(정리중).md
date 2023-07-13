@@ -1,4 +1,3 @@
-# 0. 환경 설정
 
 1. 참고 : https://github.com/LENATeam/spring-6-recipes
 2. java19 
@@ -170,7 +169,8 @@
                 
                 FAILURE: Build completed with 3 failures.
                 
-            - 오류나는 부분 대부분 참조 관련 에러
+            - 오류나는 부분 대부분 참조 관련 에러 (recipes에 소스 수정하면 없어짐)
+
         
 6. 
 
