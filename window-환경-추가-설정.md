@@ -13,8 +13,8 @@ def getProjectName(String dir) {
 def getProjectName(String dir) {
 def projName = (dir - (rootDir.toString() + "/")).replaceAll('/', ':')
 if ( projName.equals(dir) ) {
-projName = (dir - (rootDir.toString() + "\\")).replaceAll('\\\\', ':')
+	projName = (dir - (rootDir.toString() + "\\")).replaceAll('\\\\', ':')
 }
-return projName
+	return projName
 }
 ```
