@@ -14,12 +14,12 @@
 3. vscode 설치  : [vscode download](https://code.visualstudio.com/download)
     1. extension 설치 
         
-        ![Untitled](0%20%E1%84%92%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%BC%2020d7e793a8cf4838b5035457792dac66/Untitled.png)
+        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/71ae9c69-89c1-40de-81f0-94cecebff410/Untitled.png)
         
         - [https://spring.io/tools](https://spring.io/tools)
             - ****Spring Boot Extension Pack****
                 
-                ![Untitled](0%20%E1%84%92%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%BC%2020d7e793a8cf4838b5035457792dac66/Untitled%201.png)
+               ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b1f5b3e1-ef17-46e1-9a70-46ad22a7c813/Untitled.png)
                 
             - (설치 안함 ) Lombok Annotations Support for VS Code ?? 필요 없을 듯 : Java 라이브러리로 반복되는 `getter`, `setter`, `toString` 등의 메서드 작성 코드를 줄여주는 코드 다이어트 라이브러리
     2. download git for windows
@@ -170,7 +170,7 @@
                 
                 FAILURE: Build completed with 3 failures.
                 
-            - 오류나는 부분은 아마도 문제 풀어서 해결 하면 없어질 듯 (대부분 참조 관련 에러 )
+            - 오류나는 부분 대부분 참조 관련 에러
         
 6. 
 
