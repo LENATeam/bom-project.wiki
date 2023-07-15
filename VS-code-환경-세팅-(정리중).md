@@ -169,26 +169,21 @@
                 
                 FAILURE: Build completed with 3 failures.
                 
-            - 오류나는 부분 대부분 참조 관련 에러 (recipes에 소스 수정하면 없어짐)
+            - 오류나는 부분 대부분 참조 관련 에러 (recipes와 비교 및 소스 수정하면 없어짐)
 
         
-6. 
+6. build 후 run 
+
+    - 마우스 우클릭 또는 우측 상단
+    - 결과 
+      ![Untitled](https://github.com/LENATeam/bom-project/assets/104717866/8c74668e-7f07-476c-b8e9-84914f486f8e)
 
 - vscode extension list
+
     - ****Spring Boot Extension Pack (필수)****
-        
-        ![Untitled](0%20%E1%84%92%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%BC%2020d7e793a8cf4838b5035457792dac66/Untitled%201.png)
         
     - ****Gradle for Java (필수****
         
-        ![Untitled](0%20%E1%84%92%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%BC%2020d7e793a8cf4838b5035457792dac66/Untitled%2015.png)
-        
     - ****Language Support for Java(TM) by Red Hat (어쩌다 보니 설치된…)****
         
-        ![Untitled](0%20%E1%84%92%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%BC%2020d7e793a8cf4838b5035457792dac66/Untitled%2016.png)
-        
     - ****Debugger for Java (어쩌다 보니 설치된…)****
-        
-        ![Untitled](0%20%E1%84%92%E1%85%AA%E1%86%AB%E1%84%80%E1%85%A7%E1%86%BC%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%BC%2020d7e793a8cf4838b5035457792dac66/Untitled%2017.png)
-        
-    -
