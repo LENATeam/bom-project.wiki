@@ -1,0 +1,46 @@
+1. STS 다운로드 
+
+아래 사이트에서 설치하고자 하는 OS에 맞는 파일을 다운로드 받는다. 본 문서는 STS 4.19.0 버전을 기준으로 작성한다.
+https://spring.io/tools
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/d4174e3a-f5ae-4f64-a16d-b74933517662)
+
+다운로드 받은 파일의 압축을 해제한다. 
+
+파일명이 너무 길어 압축해제에 실패할 경우 아래와 같이 조치한다. 
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/f82caa61-1f8c-4d4a-a207-ead16f3d35aa)
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/39dcaf52-5050-4e4d-9502-83ddb56ce425)
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/e61f1ff7-606c-4f3d-8fb4-574ccee89ae8)
+
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/d83968fe-9d6f-4735-9a0c-cc1128c16cda)
+
+
+
+2. Spring 6 recipe 코드 clone
+
+원하는 workspace 경로에서 아래 명령어로 spring-6-recipes 코드를 clone 해준다.
+
+```
+$ git clone https://github.com/LENATeam/spring-6-recipes.git
+```
+
+3. STS 실행 
+
+압축 해제된 경로 하위 sts-4.19.0.RELEASE 폴더 하위에 SpringToolSuite4.exe 를 실행한다.
+원하는 경로로 Workspace 경로를 지정해주고 Launch 버튼을 클릭한다.
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/968bd179-fced-40d6-a6ab-8b1354f679e4)
+
+STS 초기화면이다.
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/dfeeeae1-7efa-47b0-9d2f-db57f8eea6e2)
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/acb2bc70-655f-4d2b-96ea-5ad4084d6738)
+
