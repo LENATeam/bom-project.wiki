@@ -44,3 +44,18 @@ STS 초기화면이다.
 
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/acb2bc70-655f-4d2b-96ea-5ad4084d6738)
 
+
+JAVA 19 설치
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/22bb8811-1620-4a7d-9f8d-eaf43edfcfbb)
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/b2153441-f0bb-41f6-a659-d8ebdd73560e)
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/37b0b330-e700-489d-8f37-db8f6677da2e)
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/246fda50-e872-4752-8446-24066ef71b1d)
+
