@@ -59,3 +59,20 @@ JAVA 19 설치
 
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/246fda50-e872-4752-8446-24066ef71b1d)
 
+
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/ca37efa4-b26e-428c-b03d-86f955ad39ac)
+
+
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/38760710-e4dc-4075-af98-8a8c7a70e49e)
+
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/510c3f1d-c01c-4955-b47e-93a522db08cd)
+
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/346a49b6-2f45-4e37-9720-3d0b9b6bfef6)
+
