@@ -85,3 +85,23 @@ STS 초기화면이다.
 
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/346a49b6-2f45-4e37-9720-3d0b9b6bfef6)
 
+
+
+Import Projects.. 를 선택한다. 
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/168a6441-6e48-4add-942a-acef90a31357)
+
+Gradle > Existing Gradle Project 를 선택한다. 
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/528b9539-d9a3-48c0-baca-a68af93fab85)
+
+소스코드를 받은 위치로 디렉터리를 지정한다. 
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/1d4cbf52-552a-405a-b2cd-53ce713e663a)
+
+Import preview 내용을 확인한 뒤 Finish 를 선택하여 프로젝트를 가져온다.
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/265a27e5-a65e-436b-96f6-a2d8c69dccb6)
+
+
+
