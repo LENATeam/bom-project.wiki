@@ -105,3 +105,52 @@ Import preview 내용을 확인한 뒤 Finish 를 선택하여 프로젝트를 �
 
 
 
+### Gradle 설정
+
+gradle.properties에 아래와 같이 java 위치(org.gradle.java.home)를 추가해 준다.
+
+```
+group=com.apress.spring6recipes
+version=6.0.0-SNAPSHOT
+
+org.gradle.java.home=C:\\Program Files\\Java\\jdk-19.0.2
+org.gradle.caching=true
+org.gradle.parallel=true
+org.gradle.jvmargs=-Xmx2g -Dfile.encoding=UTF-8
+org.gradle.warning.mode=all
+```
+
+IntelliJ 기동 후 https://github.com/LENATeam/spring-6-recipes.git로부터 받은 프로젝트를 연다.  
+Gradle Run을 하게 되면 아래와 같은 오류를 볼 수 있다.
+
+```
+A problem occurred configuring project ':C:\davidyu\git\spring-6-recipes\ch01\recipe_1_10_i'.
+> The project name '\davidyu\git\spring-6-recipes\ch01\recipe_1_10_i' must not contain any of the following characters: [/, \, :, <, >, ", ?, *, |]. Set the 'rootProject.name' or adjust the 'include' statement (see https://docs.gradle.org/7.6/dsl/org.gradle.api.initialization.Settings.html#org.gradle.api.initialization.Settings:include(java.lang.String[]) for more details).
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+
+```
+
+위 원인은 window 환경에서만 발생하며, 이를 수정하기 위해서는 settings.gradle을 수정한다.
+
+settings.gradle(기존)
+
+```
+def getProjectName(String dir) {
+    return (dir - (rootDir.toString() + "/")).replaceAll("/", ":")
+}
+```
+
+settings.gradle(변경 후)
+
+```
+def getProjectName(String dir) {
+     def projName = (dir - (rootDir.toString() + "/")).replaceAll('/', ':')
+     if ( projName.equals(dir) ) {
+        projName = (dir - (rootDir.toString() + "\\")).replaceAll('\\\\', ':')
+     }
+    return projName
+}
+```
