@@ -51,7 +51,7 @@ STS 초기화면이다.
 
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/dfeeeae1-7efa-47b0-9d2f-db57f8eea6e2)
 
-## Project 가져오기
+## Project 설정
 
 Import Projects.. 를 선택한다. 
 
@@ -125,7 +125,7 @@ def getProjectName(String dir) {
 }
 ```
 
-### gradle tasks
+## gradle tasks
 
 gradlew 를 실행한다. 
 
@@ -165,7 +165,7 @@ BUILD SUCCESSFUL in 1m 36s
 1 actionable task: 1 executed
 ```
 
-#### gradle build 
+### gradle build 
 아래와 같이 sub project를 build 할 수 있다.
 ```
 PS C:\Users\user\Documents\workspace\spring-6-recipes> .\gradlew ch02:recipe_2_1_i:build
@@ -174,7 +174,7 @@ BUILD SUCCESSFUL in 19s
 9 actionable tasks: 2 executed, 7 up-to-date
 ```
 
-#### gradle docker
+### gradle docker
 docker 태스크로 docker 이미지를 생성한다. 
 
 ```
@@ -212,7 +212,7 @@ BUILD SUCCESSFUL in 1m 6s
 11 actionable tasks: 2 executed, 9 up-to-date
 ```
 
-#### gradle dockerRun
+### gradle dockerRun
 dockerRun 태스크로 docker 컨테이너를 실행한다. 
 
 ```
