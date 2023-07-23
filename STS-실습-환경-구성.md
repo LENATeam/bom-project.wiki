@@ -165,4 +165,10 @@ BUILD SUCCESSFUL in 1m 36s
 1 actionable task: 1 executed
 ```
 
+아래와 같이 sub project를 build 할 수 있다.
+```
+PS C:\Users\user\Documents\workspace\spring-6-recipes> .\gradlew ch02:recipe_2_1_i:build
 
+BUILD SUCCESSFUL in 19s
+9 actionable tasks: 2 executed, 7 up-to-date
+```
