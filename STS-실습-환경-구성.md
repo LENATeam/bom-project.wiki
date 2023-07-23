@@ -125,7 +125,7 @@ def getProjectName(String dir) {
 }
 ```
 
-### gradle build
+### gradle tasks
 
 gradlew 를 실행한다. 
 
@@ -165,10 +165,65 @@ BUILD SUCCESSFUL in 1m 36s
 1 actionable task: 1 executed
 ```
 
+#### gradle build 
 아래와 같이 sub project를 build 할 수 있다.
 ```
 PS C:\Users\user\Documents\workspace\spring-6-recipes> .\gradlew ch02:recipe_2_1_i:build
 
 BUILD SUCCESSFUL in 19s
 9 actionable tasks: 2 executed, 7 up-to-date
+```
+
+#### gradle docker
+docker 태스크로 docker 이미지를 생성한다. 
+
+```
+> Task :ch02:recipe_2_1_i:docker
+#0 building with "default" instance using docker driverk <task>
+<===========--> 86% EXECUTING [4s]
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:ed
+#1 transferring dockerfile: 912B 0.0s done
+#1 DONE 0.2s
+> :ch13
+#2 [internal] load .dockerignore
+#2 transferring context: 2B 0.0s done
+#2 DONE 0.2s
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:19-jdk-alpine
+#3 DONE 4.4s
+
+#4 [1/8] FROM docker.io/library/eclipse-temurin:19-jdk-alpine@sha256:7e4fc4b3ae1bd8ed4205bfd76e4ebeefca3904653f8ee3ba6ac2427cc28b03c9
+#4 resolve docker.io/library/eclipse-temurin:19-jdk-alpine@sha256:7e4fc4b3ae1bd8ed4205bfd76e4ebeefca3904653f8ee3ba6ac2427cc28b03c9 0.1s done
+...
+(중략)
+...
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 0.4s done
+#13 writing image sha256:d1c8f990f2661800bb2c7cfd1dbab63a1008769bcde2681a611a0d63846e0097 done
+#13 naming to docker.io/s6r/court-web:recipe_2_1_i 0.0s done
+#13 DONE 0.4s
+
+What's Next?
+  View summary of image vulnerabilities and recommendations ??docker scout quickview
+<=
+BUILD SUCCESSFUL in 1m 6s
+11 actionable tasks: 2 executed, 9 up-to-date
+```
+
+#### gradle dockerRun
+dockerRun 태스크로 docker 컨테이너를 실행한다. 
+
+```
+PS C:\workspace-spring-tool-suite-4-4.19.0.RELEASE\spring-6-recipes>  .\gradlew ch02:recipe_2_1_i:dockerRun
+
+> Task :ch02:recipe_2_1_i:dockerRun
+4984edb0898ac6f78abcd12a4ea7f73722994f32b79fa8a7da62f55870ba34dc
+
+> Task :ch02:recipe_2_1_i:dockerRunStatus
+Docker container 's6r-court-web-recipe_2_1_i' is RUNNING.
+
+BUILD SUCCESSFUL in 5s
+2 actionable tasks: 2 executed
 ```
