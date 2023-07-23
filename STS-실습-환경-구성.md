@@ -1,4 +1,19 @@
-1. STS 다운로드 
+# Spring6-Recipes STS 설치 가이드
+
+## Spring 6 recipe 소스 받기
+
+원하는 workspace 경로에서 아래 명령어로 spring-6-recipes 코드를 clone 해준다.
+
+```
+$ git clone https://github.com/Apress/spring-6-recipes.git
+```
+
+## 기본 환경설정
+
+- JDK19 설치
+- Gradle 설치(https://gradle.org/)
+
+## STS 다운로드 
 
 아래 사이트에서 설치하고자 하는 OS에 맞는 파일을 다운로드 받는다. 본 문서는 STS 4.19.0 버전을 기준으로 작성한다.
 https://spring.io/tools
@@ -23,15 +38,9 @@ https://spring.io/tools
 
 
 
-2. Spring 6 recipe 코드 clone
 
-원하는 workspace 경로에서 아래 명령어로 spring-6-recipes 코드를 clone 해준다.
 
-```
-$ git clone https://github.com/LENATeam/spring-6-recipes.git
-```
-
-3. STS 실행 
+## STS 실행 
 
 압축 해제된 경로 하위 sts-4.19.0.RELEASE 폴더 하위에 SpringToolSuite4.exe 를 실행한다.
 원하는 경로로 Workspace 경로를 지정해주고 Launch 버튼을 클릭한다.
@@ -45,7 +54,7 @@ STS 초기화면이다.
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/acb2bc70-655f-4d2b-96ea-5ad4084d6738)
 
 
-JAVA 19 설치
+
 
 
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/22bb8811-1620-4a7d-9f8d-eaf43edfcfbb)
