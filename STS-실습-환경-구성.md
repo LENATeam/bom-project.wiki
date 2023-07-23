@@ -57,16 +57,7 @@ STS 초기화면이다.
 
 
 
-![image](https://github.com/LENATeam/bom-project/assets/67827968/22bb8811-1620-4a7d-9f8d-eaf43edfcfbb)
 
-
-![image](https://github.com/LENATeam/bom-project/assets/67827968/b2153441-f0bb-41f6-a659-d8ebdd73560e)
-
-
-![image](https://github.com/LENATeam/bom-project/assets/67827968/37b0b330-e700-489d-8f37-db8f6677da2e)
-
-
-![image](https://github.com/LENATeam/bom-project/assets/67827968/246fda50-e872-4752-8446-24066ef71b1d)
 
 
 
@@ -85,7 +76,7 @@ STS 초기화면이다.
 
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/346a49b6-2f45-4e37-9720-3d0b9b6bfef6)
 
-
+== Project 가져오기
 
 Import Projects.. 를 선택한다. 
 
@@ -103,7 +94,23 @@ Import preview 내용을 확인한 뒤 Finish 를 선택하여 프로젝트를 �
 
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/265a27e5-a65e-436b-96f6-a2d8c69dccb6)
 
+### JRE 설정
 
+Windows > Preferences 메뉴로 들어가서 좌측 목록에서 Java > Installed JREs 를 선택하고 Add 버튼을 선택하여 Java 19버전을 추가해준다. 
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/22bb8811-1620-4a7d-9f8d-eaf43edfcfbb)
+
+Standard VM 을 선택하고 다음으로 넘어간다. 
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/b2153441-f0bb-41f6-a659-d8ebdd73560e)
+
+Java 19를 설치한 디렉터리를 지정해준다. 
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/37b0b330-e700-489d-8f37-db8f6677da2e)
+
+추가한 JDK 19 를 체크해준다. 
+
+![image](https://github.com/LENATeam/bom-project/assets/67827968/246fda50-e872-4752-8446-24066ef71b1d)
 
 ### Gradle 설정
 
