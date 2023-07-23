@@ -51,32 +51,7 @@ STS 초기화면이다.
 
 ![image](https://github.com/LENATeam/bom-project/assets/67827968/dfeeeae1-7efa-47b0-9d2f-db57f8eea6e2)
 
-![image](https://github.com/LENATeam/bom-project/assets/67827968/acb2bc70-655f-4d2b-96ea-5ad4084d6738)
-
-
-
-
-
-
-
-
-
-
-![image](https://github.com/LENATeam/bom-project/assets/67827968/ca37efa4-b26e-428c-b03d-86f955ad39ac)
-
-
-
-
-![image](https://github.com/LENATeam/bom-project/assets/67827968/38760710-e4dc-4075-af98-8a8c7a70e49e)
-
-
-
-![image](https://github.com/LENATeam/bom-project/assets/67827968/510c3f1d-c01c-4955-b47e-93a522db08cd)
-
-
-![image](https://github.com/LENATeam/bom-project/assets/67827968/346a49b6-2f45-4e37-9720-3d0b9b6bfef6)
-
-== Project 가져오기
+## Project 가져오기
 
 Import Projects.. 를 선택한다. 
 
@@ -150,9 +125,10 @@ def getProjectName(String dir) {
 }
 ```
 
-
+### gradle build
 
 gradlew 를 실행한다. 
+
 ```
 
 PS C:\Users\user\Documents\workspace\spring-6-recipes> .\gradlew
@@ -188,3 +164,5 @@ For troubleshooting, visit https://help.gradle.org
 BUILD SUCCESSFUL in 1m 36s
 1 actionable task: 1 executed
 ```
+
+
